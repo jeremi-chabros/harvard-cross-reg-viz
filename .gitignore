@@ -1,0 +1,9 @@
+# Dataset – not shared per syllabus terms
+*.csv
+
+# Project docs (not needed for the hosted site)
+*.pdf
+*.txt
+
+# macOS
+.DS_Store
